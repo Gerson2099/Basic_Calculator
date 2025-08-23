@@ -1,0 +1,62 @@
+type: edu
+files:
+  - name: src/main/java/org/hyperskill/calculator/MainActivity.kt
+    visible: true
+    learner_created: false
+  - name: src/main/res/drawable/ic_launcher_background.xml
+    visible: true
+    learner_created: false
+  - name: src/main/res/drawable-v24/ic_launcher_foreground.xml
+    visible: true
+    learner_created: false
+  - name: src/main/res/layout/activity_main.xml
+    visible: true
+    learner_created: false
+  - name: src/main/res/mipmap-anydpi-v26/ic_launcher.xml
+    visible: true
+    learner_created: false
+  - name: src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml
+    visible: true
+    learner_created: false
+  - name: src/main/res/values/colors.xml
+    visible: true
+    learner_created: false
+  - name: src/main/res/values/strings.xml
+    visible: true
+    learner_created: false
+  - name: src/main/res/values/styles.xml
+    visible: true
+    learner_created: false
+  - name: src/main/AndroidManifest.xml
+    visible: true
+    learner_created: false
+  - name: build.gradle
+    visible: true
+    learner_created: false
+  - name: src/test/java/org/hyperskill/calculator/internals/AbstractUnitTest.kt
+    visible: false
+    learner_created: false
+  - name: src/test/java/org/hyperskill/calculator/internals/BasicCalculatorUnitTest.kt
+    visible: false
+    learner_created: false
+  - name: src/test/java/org/hyperskill/calculator/internals/CalculatorView.kt
+    visible: false
+    learner_created: false
+  - name: src/test/java/org/hyperskill/calculator/Stage2UnitTest.kt
+    visible: false
+    learner_created: false
+  - name: src/test/java/org/hyperskill/calculator/Stage3UnitTest.kt
+    visible: false
+    learner_created: false
+  - name: src/test/java/org/hyperskill/calculator/Stage4UnitTest.kt
+    visible: false
+    learner_created: false
+feedback_link: https://hyperskill.org/projects/190/stages/952/implement#comment
+status: Failed
+feedback:
+  message: "Looks like your calculator can&#39;t handle doing action after action.,\
+    \ displayEditText hint was not set properly"
+  time: "Thu, 21 Aug 2025 21:18:08 UTC"
+  expected: 200.0
+  actual: -12500.0
+record: -1
